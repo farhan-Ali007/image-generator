@@ -1,0 +1,23 @@
+{
+  "name": "image-generation-api",
+  "version": "1.0.0",
+  "description": "Fast multi-provider image generation API without watermarks",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["image-generation", "ai", "api", "stable-diffusion"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "replicate": "^0.25.2",
+    "together-ai": "^0.6.0",
+    "cors": "^2.8.5",
+    "form-data": "^4.0.0"
+  }
+}
